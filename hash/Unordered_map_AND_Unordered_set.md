@@ -107,5 +107,4 @@ unordered_map<int, int> mp;
 
 - `unordered_set`：存储元素本身。
 - `unordered_map`：存储 Key 和 Value 的对应关系。
-
-两者都具有平均 O(1) 的查找效率，适合解决需要快速查找元素的算法问题。
+- 两者都具有平均 O(1) 的查找效率，适合解决需要快速查找元素的算法问题。
